@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+.env
+
+# Project specific
+sago_dataset/
+# sago_model.pth # Keep the model if desired, but 16MB is fine for GitHub.
+# If the model is too large, it should be in .gitignore and uploaded elsewhere.
