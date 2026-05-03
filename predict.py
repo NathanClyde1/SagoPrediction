@@ -55,5 +55,8 @@ if __name__ == "__main__":
             print(f"File not found: {img_path}")
         else:
             label, confidence = predict(img_path)
-            print(f"Prediction: {label}")
-            print(f"Confidence: {confidence:.4f}")
+            print(f"Prediction: {label.capitalize()} Sago")
+            print(f"Confidence: {confidence * 100:.1f}%")
+            
+            if confidence < 0.80:
+                print("Warning: Low confidence prediction. Please verify visually.")
